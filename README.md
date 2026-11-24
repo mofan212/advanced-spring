@@ -4,11 +4,11 @@
 
 共分为 5 大篇章：
 
-1. [【Spring 四十九讲】容器与 Bean](https://mofan212.github.io/posts/spring-forty-nine-lectures-container-and-bean/): 对应第一讲到第八讲
-2. [【Spring 四十九讲】AOP](https://mofan212.github.io/posts/spring-forty-nine-lectures-aop/): 对应第九讲到第十九讲
-3. [【Spring 四十九讲】WebMVC](https://mofan212.github.io/posts/spring-forty-nine-lectures-mvc/): 对应第廿讲到第卅六讲
-4. [【Spring 四十九讲】SpringBoot](https://mofan212.github.io/posts/spring-forty-nine-lectures-spring-boot/): 对应第卅七讲到第卌二讲
-5. [【Spring 四十九讲】杂项](https://mofan212.github.io/posts/spring-forty-nine-lectures-sundry/): 对应第卌三讲到第卌九讲
+1. [【Spring 四十九讲】容器与 Bean](https://mofan212.github.io/posts/spring-in-49-lectures-container-and-beans/): 对应第一讲到第八讲
+2. [【Spring 四十九讲】AOP](https://mofan212.github.io/posts/spring-in-49-lectures-aop/): 对应第九讲到第十九讲
+3. [【Spring 四十九讲】WebMVC](https://mofan212.github.io/posts/spring-in-49-lectures-mvc/): 对应第廿讲到第卅六讲
+4. [【Spring 四十九讲】Spring Boot](https://mofan212.github.io/posts/spring-in-49-lectures-spring-boot/): 对应第卅七讲到第卌二讲
+5. [【Spring 四十九讲】杂项](https://mofan212.github.io/posts/spring-in-49-lectures-sundry/): 对应第卌三讲到第卌九讲
 
 # 2. 运行项目
 
@@ -22,11 +22,12 @@ mvn compile
 
 # 3. 推荐阅读
 
-- [从回调到 LambdaSafe](https://mofan212.github.io/posts/from-callback-to-lambdasafe/)
-- [获取 ApplicationContext](https://mofan212.github.io/posts/get-applicationcontext/)
-- [@Configuration 注解的那些事](https://mofan212.github.io/posts/configuration-annotation/)
-- [@SpringBoot 常用拓展点](https://mofan212.github.io/posts/common-extension-points-in-spring-boot/) (**强烈推荐**)
-- [SpringBoot Shutdown Hook](https://mofan212.github.io/posts/springboot-shutdown-hook/)
-- [Spring 的事件监听机制](https://mofan212.github.io/posts/spring-application-event/) (**推荐**)
-- [BeanDefinition](https://mofan212.github.io/posts/spring-beandefinition/)
-- [Spring 配置类的解析](https://mofan212.github.io/posts/how-to-parse-spring-configuration-classes/) (**推荐**)
+- [从回调到 LambdaSafe](https://mofan212.github.io/posts/from-callbacks-to-lambda-safe/)
+- [获取 ApplicationContext](https://mofan212.github.io/posts/accessing-the-spring-application-context/)
+- [@Configuration 注解的那些事](https://mofan212.github.io/posts/spring-configuration-annotation/)
+- [Spring Boot 常用拓展点](https://mofan212.github.io/posts/common-extension-points-in-spring-boot/) (**强烈推荐**)
+- [Spring Boot Shutdown Hook](https://mofan212.github.io/posts/spring-boot-shutdown-hook/)
+- [Spring 的事件监听机制](https://mofan212.github.io/posts/spring-application-events/) (**推荐**)
+- [BeanDefinition](https://mofan212.github.io/posts/spring-bean-definition/)
+- [Spring 配置类的解析](https://mofan212.github.io/posts/how-spring-parses-configuration-classes/) (**推荐**)
+- [Spring Boot 自动配置原理](https://mofan212.github.io/posts/spring-boot-auto-configuration/)
